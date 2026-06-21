@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spoken English & Grammar Course Portal</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <style>
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 1.5rem;
+      background-color: var(--bg-page);
+    }
+    .portal-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 3rem 2rem;
+      text-align: center;
+      max-width: 480px;
+      width: 100%;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+    }
+    .portal-icon {
+      font-size: 3rem;
+      margin-bottom: 1.5rem;
+    }
+    h1 {
+      font-family: var(--font-serif);
+      font-size: 2.8rem;
+      margin-bottom: 1rem;
+      line-height: 1.1;
+    }
+    p {
+      color: var(--text-muted);
+      font-size: 1.1rem;
+      margin-bottom: 2rem;
+    }
+    .btn-enter {
+      display: inline-block;
+      background-color: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 0.8rem 2rem;
+      border-radius: var(--radius);
+      font-weight: 600;
+      font-size: 1.1rem;
+      transition: opacity 0.2s ease;
+    }
+    .btn-enter:hover {
+      opacity: 0.9;
+    }
+  </style>
+  <script>
+    // Automatic redirect to the dashboard after a short moment
+    window.location.href = "lessons/index.html";
+  </script>
+</head>
+<body>
+  <div class="portal-card">
+    <div class="portal-icon">🗣️</div>
+    <h1>Spoken English & Grammar</h1>
+    <p>Welcome to your learning portal. Redirecting you to the syllabus dashboard...</p>
+    <a href="lessons/index.html" class="btn-enter">Enter Dashboard manually</a>
+  </div>
+</body>
+</html>

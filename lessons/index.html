@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spoken English & Grammar Course Dashboard</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <style>
+    .dashboard-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+    @media (min-width: 600px) {
+      .dashboard-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+    .dashboard-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+      transition: all 0.2s ease;
+    }
+    .dashboard-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+    .dashboard-card h3 {
+      margin-top: 0;
+      font-family: var(--font-serif);
+      font-size: 1.6rem;
+      font-weight: 400;
+      color: var(--text-serif);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 0.25rem 0.5rem;
+      border-radius: 4px;
+      margin-bottom: 0.75rem;
+      letter-spacing: 0.05em;
+    }
+    .badge.completed {
+      background-color: var(--success-soft);
+      color: var(--success);
+      border: 1px solid var(--success);
+    }
+    .badge.reference {
+      background-color: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid var(--accent);
+    }
+    .badge.system {
+      background-color: var(--border);
+      color: var(--text-muted);
+      border: 1px solid var(--border-focus);
+    }
+    .card-link {
+      display: inline-block;
+      margin-top: 1rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .card-link:hover {
+      text-decoration: underline;
+    }
+    .stats-bar {
+      display: flex;
+      gap: 1rem;
+      margin-bottom: 2rem;
+      background-color: var(--accent-soft);
+      border: 1px solid var(--accent);
+      padding: 1rem 1.5rem;
+      border-radius: var(--radius);
+      align-items: center;
+      justify-content: space-around;
+    }
+    .stat-item {
+      text-align: center;
+    }
+    .stat-number {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1;
+    }
+    .stat-label {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-top: 0.25rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="lesson-meta">English Learning Portal</div>
+      <h1>Your Syllabus Dashboard</h1>
+      <p>Track your progress, access completed interactive lessons, and view cheat sheets to support your journey to fluent English.</p>
+    </header>
+
+    <main>
+      <!-- Stats / Progress Summary -->
+      <div class="stats-bar">
+        <div class="stat-item">
+          <div class="stat-number">4/5</div>
+          <div class="stat-label">Lessons Mastered</div>
+        </div>
+        <div class="stat-item" style="border-left: 1px solid var(--accent); border-right: 1px solid var(--accent); padding: 0 1.5rem;">
+          <div class="stat-number">100%</div>
+          <div class="stat-label">Quiz Success Rate</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">5</div>
+          <div class="stat-label">Quick Cheat Sheets</div>
+        </div>
+      </div>
+
+      <h2>Interactive Lessons</h2>
+      <p>Review lessons to build storage strength and keep structures fresh in your memory.</p>
+      
+      <div class="dashboard-grid">
+        <!-- Lesson 1 -->
+        <div class="dashboard-card">
+          <span class="badge completed">Mastered (3/3)</span>
+          <h3>1. Introducing Yourself (SVO)</h3>
+          <p>Master Subject-Verb-Object (SVO) ordering, basic vocabulary, and build immediate speaking confidence.</p>
+          <a href="0001-introducing-yourself-svo.html" class="card-link">Start Lesson →</a>
+        </div>
+
+        <!-- Lesson 2 -->
+        <div class="dashboard-card">
+          <span class="badge completed">Mastered (3/3)</span>
+          <h3>2. Capitalization & Job Agreements</h3>
+          <p>Master the MINTS capitalization guidelines and correct singular job role agreements using "a" vs "an".</p>
+          <a href="0002-capitalization-and-agreement.html" class="card-link">Start Lesson →</a>
+        </div>
+
+        <!-- Lesson 3 -->
+        <div class="dashboard-card">
+          <span class="badge completed">Mastered (3/3)</span>
+          <h3>3. Describing Your Day (Simple Present)</h3>
+          <p>Describe routine work actions and responsibilities correctly using singular vs plural subject-verb agreements.</p>
+          <a href="0003-describing-your-day.html" class="card-link">Start Lesson →</a>
+        </div>
+
+        <!-- Lesson 4 -->
+        <div class="dashboard-card">
+          <span class="badge completed">Mastered (3/3)</span>
+          <h3>4. Asking Questions in Meetings</h3>
+          <p>Master how to ask open/closed questions and use polite meeting phrases to actively participate in calls.</p>
+          <a href="0004-asking-questions.html" class="card-link">Start Lesson →</a>
+        </div>
+
+        <!-- Lesson 5 -->
+        <div class="dashboard-card">
+          <span class="badge reference">New Lesson</span>
+          <h3>5. Talking About Past Experience</h3>
+          <p>Learn the Simple Past Tense to describe completed work, build interview-ready sentences, and master irregular verbs.</p>
+          <a href="0005-talking-about-past-experience.html" class="card-link">Start Lesson →</a>
+        </div>
+      </div>
+
+      <h2>Quick Reference Guides</h2>
+      <p>Use these compressed grammar cheat sheets during your daily speaking challenges or real-world tasks.</p>
+
+      <div class="dashboard-grid" style="margin-top: 1rem;">
+        <!-- Reference 1 -->
+        <div class="dashboard-card">
+          <span class="badge reference">Reference</span>
+          <h3>SVO Cheat Sheet</h3>
+          <p>The standard SVO sentence formula, breakdowns, templates, and how to identify incomplete structures.</p>
+          <a href="../reference/svo-cheat-sheet.html" class="card-link">Open Cheat Sheet →</a>
+        </div>
+
+        <!-- Reference 2 -->
+        <div class="dashboard-card">
+          <span class="badge reference">Reference</span>
+          <h3>Capitalization & Jobs</h3>
+          <p>The MINTS capitalization rules and spelling exceptions when describing roles and singular identities.</p>
+          <a href="../reference/capitalization-rules.html" class="card-link">Open Cheat Sheet →</a>
+        </div>
+
+        <!-- Reference 3 -->
+        <div class="dashboard-card">
+          <span class="badge reference">Reference</span>
+          <h3>Simple Present Tense</h3>
+          <p>Subject-verb agreement tables, base verbs vs plural verbs, spelling rules, and common work verbs.</p>
+          <a href="../reference/present-tense-guide.html" class="card-link">Open Cheat Sheet →</a>
+        </div>
+
+        <!-- Reference 4 -->
+        <div class="dashboard-card">
+          <span class="badge reference">Reference</span>
+          <h3>Asking Questions</h3>
+          <p>Closed (Yes/No) questions, Wh- question structures, and templates for active meeting participation.</p>
+          <a href="../reference/asking-questions-guide.html" class="card-link">Open Cheat Sheet →</a>
+        </div>
+
+        <!-- Reference 5 -->
+        <div class="dashboard-card">
+          <span class="badge reference">Reference</span>
+          <h3>Simple Past Tense</h3>
+          <p>Regular -ed spelling rules, 20 essential irregular verbs, negative constructions, and common mistake corrections.</p>
+          <a href="../reference/simple-past-guide.html" class="card-link">Open Cheat Sheet →</a>
+        </div>
+      </div>
+
+      <h2>Course Materials</h2>
+      <p>Global files governing your studies in this workspace.</p>
+
+      <div class="dashboard-grid" style="margin-top: 1rem; margin-bottom: 3rem;">
+        <!-- Mission -->
+        <div class="dashboard-card">
+          <span class="badge system">Mission</span>
+          <h3>Mission Document</h3>
+          <p>View your why, success criteria, constraints, and scope boundaries for your Spoken English goals.</p>
+          <a href="../MISSION.md" class="card-link">Open MISSION.md →</a>
+        </div>
+
+        <!-- Glossary -->
+        <div class="dashboard-card">
+          <span class="badge system">Glossary</span>
+          <h3>Master Glossary</h3>
+          <p>A list of grammatical terms you have successfully understood and incorporated into your skills.</p>
+          <a href="../GLOSSARY.md" class="card-link">Open GLOSSARY.md →</a>
+        </div>
+      </div>
+
+    </main>
+  </div>
+</body>
+</html>
